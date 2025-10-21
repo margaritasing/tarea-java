@@ -1,0 +1,11 @@
+ID,Descripcion,Completada,FechaVencimiento
+1,"Estudiar para el examen de Java",true,2025-10-05
+2,"Completar proyecto integrador",true,2025-09-30
+3,"Leer documentación de Spring Boot",true,2025-10-15
+4,"Hacer ejercicios de algoritmos",true,
+5,"Revisar código con el equipo",true,
+6,"Proyecto de Java",false,
+7,"Documentación del código",false,
+8,"Entrega final",false,2025-10-01
+9,"Presentación",false,2025-09-28
+10,"Revisión de código",false,2025-12-15
